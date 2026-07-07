@@ -1,0 +1,31 @@
+﻿@model IEnumerable<StudentApp.Models.Student>
+
+<h1>All Students</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Name</td>
+                <td>@student.Age</td>
+                <td>@student.Course</td>
+                <td>
+                    <a href="@Url.Action("Details", new { id = student.Id })">Details</a> |
+                    <a href="@Url.Action("Edit", new { id = student.Id })">Edit</a> |
+                    <a href="@Url.Action("Delete", new { id = student.Id })">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a href="@Url.Action("Create")">Add New Student</a>

@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\StudentApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|c:\\users\\admin\\source\\repos\\studentapp\\studentapp\\views\\student\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{417B5C1B-2A8D-08E2-FA2E-79052B8E8D42}|StudentApp\\StudentApp.csproj|solutionrelative:studentapp\\views\\student\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "StudentApp\\Views\\Student\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "StudentApp\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T05:41:18.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Program.cs",
+              "RelativeDocumentMoniker": "StudentApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Program.cs",
+              "RelativeToolTip": "StudentApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:30:43.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Delete.cshtml",
+              "RelativeDocumentMoniker": "StudentApp\\Views\\Student\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Delete.cshtml",
+              "RelativeToolTip": "StudentApp\\Views\\Student\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T04:46:24.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "StudentApp\\Views\\Student\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "StudentApp\\Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T04:46:10.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "StudentApp\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "StudentApp\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T04:45:48.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentApp\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentApp\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwD8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:37:47.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentApp\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Models\\Student.cs",
+              "RelativeToolTip": "StudentApp\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:36:43.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentApp\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "StudentApp\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T04:44:49.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "StudentApp\\Views\\Student\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StudentApp\\StudentApp\\Views\\Student\\Create.cshtml.cs",
+              "RelativeToolTip": "StudentApp\\Views\\Student\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:49:02.271Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+﻿@model StudentApp.Models.Student
+
+<h1>Student Details</h1>
+
+<div class="student-details">
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Age:</strong> @Model.Age</p>
+    <p><strong>Course:</strong> @Model.Course</p>
+</div>
+
+<a href="@Url.Action("Index")" class="btn btn-secondary">Back to List</a>
